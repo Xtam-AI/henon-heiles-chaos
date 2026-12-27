@@ -1,0 +1,6 @@
+submission digest: sha256:a3b02c54eb30d511e90f7d9685d526d71f8538164d92cd003be02d0fb475e4c3 (1 entries, 83950 bytes; copy kept)
+----- checker stdout -----
+{"certified_E": "11512563/250000000", "entropy_lower_bound": 2.7e-05, "level": "A", "message": "all 201 covering relations verified at E = 11512563/250000000 (= 0.04605025); covering graph has an irreducible component of 200 h-sets with spectral radius >= 1.000027, so the Poincare map has topological entropy >= 0.000027; 123241 segment integrations, 458s; records: built-in copy (no organiser records file)", "milestone": "L3", "records_version": "d97901d18c0e", "score": 50.0, "seconds": 458.4, "segment_integrations": 123241, "valid": true, "work_units": 3381000000000.0}
+----- judge -----
+task henon-heiles-chaos: checker exit code 0, 458.5 s
+reward.json: {"milestone": 3, "reward": 50.0, "valid": 1}
